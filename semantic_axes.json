@@ -1,0 +1,139 @@
+{
+  "cn": {
+    "2013-2015": {
+      "合作-冲突": 0.9995,
+      "发展-债务": -0.0002,
+      "开放-封闭": 0.9995,
+      "共赢-零和": 0.9995,
+      "多边-单边": 0.9995
+    },
+    "2014-2016": {
+      "合作-冲突": 0.9993,
+      "发展-债务": -0.0032,
+      "开放-封闭": 0.0001,
+      "共赢-零和": 0.9987,
+      "多边-单边": 0.9991
+    },
+    "2015-2017": {
+      "合作-冲突": -0.0024,
+      "发展-债务": -0.0758,
+      "开放-封闭": 0.0044,
+      "共赢-零和": 0.9585,
+      "多边-单边": 0.0043
+    },
+    "2016-2018": {
+      "合作-冲突": 0.0148,
+      "发展-债务": -0.0904,
+      "开放-封闭": 0.0318,
+      "共赢-零和": 0.9483,
+      "多边-单边": 0.9925
+    },
+    "2017-2019": {
+      "合作-冲突": 0.0106,
+      "发展-债务": -0.0771,
+      "开放-封闭": -0.0329,
+      "共赢-零和": -0.0135,
+      "多边-单边": -0.0358
+    },
+    "2018-2020": {
+      "合作-冲突": -0.0116,
+      "发展-债务": -0.0312,
+      "开放-封闭": 0.0678,
+      "共赢-零和": 0.086,
+      "多边-单边": 0.9837
+    },
+    "2020-2022": {
+      "合作-冲突": 0.9995,
+      "发展-债务": -0.0,
+      "开放-封闭": 0.9995,
+      "共赢-零和": 0.9995,
+      "多边-单边": 0.9995
+    },
+    "2021-2023": {
+      "合作-冲突": -0.0015,
+      "发展-债务": -0.0402,
+      "开放-封闭": -0.0021,
+      "共赢-零和": 0.0275,
+      "多边-单边": 0.0255
+    },
+    "2022-2024": {
+      "合作-冲突": 0.0145,
+      "发展-债务": -0.0494,
+      "开放-封闭": -0.0179,
+      "共赢-零和": 0.0041,
+      "多边-单边": 0.0166
+    }
+  },
+  "en_west": {
+    "2013-2015": {
+      "Cooperation-Conflict": -0.0212,
+      "Development-Debt": -0.0371,
+      "Openness-Closedness": -0.0209,
+      "Win-Win_vs_Zero-Sum": -0.0217,
+      "Multilateral-Unilateral": 0.0029
+    },
+    "2014-2016": {
+      "Cooperation-Conflict": -0.9307,
+      "Development-Debt": -0.0846,
+      "Openness-Closedness": -0.1009,
+      "Win-Win_vs_Zero-Sum": -0.0759,
+      "Multilateral-Unilateral": 0.0449
+    },
+    "2015-2017": {
+      "Cooperation-Conflict": -0.06,
+      "Development-Debt": -0.099,
+      "Openness-Closedness": -0.0341,
+      "Win-Win_vs_Zero-Sum": -0.009,
+      "Multilateral-Unilateral": 0.0085
+    },
+    "2016-2018": {
+      "Cooperation-Conflict": -0.0878,
+      "Development-Debt": -0.0768,
+      "Openness-Closedness": -0.0667,
+      "Win-Win_vs_Zero-Sum": -0.0475,
+      "Multilateral-Unilateral": -0.1177
+    },
+    "2017-2019": {
+      "Cooperation-Conflict": 0.0049,
+      "Development-Debt": -0.1049,
+      "Openness-Closedness": -0.0712,
+      "Win-Win_vs_Zero-Sum": -0.0308,
+      "Multilateral-Unilateral": 0.0074
+    },
+    "2018-2020": {
+      "Cooperation-Conflict": 0.0601,
+      "Development-Debt": 0.007,
+      "Openness-Closedness": 0.0933,
+      "Win-Win_vs_Zero-Sum": -0.0507,
+      "Multilateral-Unilateral": 0.0786
+    },
+    "2019-2021": {
+      "Cooperation-Conflict": 0.0629,
+      "Development-Debt": 0.1017,
+      "Openness-Closedness": 0.1438,
+      "Win-Win_vs_Zero-Sum": -0.0548,
+      "Multilateral-Unilateral": 0.2268
+    },
+    "2020-2022": {
+      "Cooperation-Conflict": 0.1069,
+      "Development-Debt": 0.1026,
+      "Openness-Closedness": 0.3126,
+      "Win-Win_vs_Zero-Sum": -0.1049,
+      "Multilateral-Unilateral": 0.231
+    },
+    "2021-2023": {
+      "Cooperation-Conflict": 0.0806,
+      "Development-Debt": 0.1515,
+      "Openness-Closedness": 0.1435,
+      "Win-Win_vs_Zero-Sum": 0.0055,
+      "Multilateral-Unilateral": 0.1843
+    },
+    "2022-2024": {
+      "Cooperation-Conflict": 0.1504,
+      "Development-Debt": 0.025,
+      "Openness-Closedness": 0.073,
+      "Win-Win_vs_Zero-Sum": -0.0082,
+      "Multilateral-Unilateral": 0.1852
+    }
+  }
+}

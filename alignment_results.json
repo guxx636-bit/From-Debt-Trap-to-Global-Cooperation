@@ -1,0 +1,38 @@
+{
+  "2013-2015": {
+    "seed_pairs": 88,
+    "rot_matrix": "/Users/gxx/Desktop/BRI_corpus_collection/results/alignments/procrustes_2013-2015.npy"
+  },
+  "2014-2016": {
+    "seed_pairs": 116,
+    "rot_matrix": "/Users/gxx/Desktop/BRI_corpus_collection/results/alignments/procrustes_2014-2016.npy"
+  },
+  "2015-2017": {
+    "seed_pairs": 207,
+    "rot_matrix": "/Users/gxx/Desktop/BRI_corpus_collection/results/alignments/procrustes_2015-2017.npy"
+  },
+  "2016-2018": {
+    "seed_pairs": 303,
+    "rot_matrix": "/Users/gxx/Desktop/BRI_corpus_collection/results/alignments/procrustes_2016-2018.npy"
+  },
+  "2017-2019": {
+    "seed_pairs": 358,
+    "rot_matrix": "/Users/gxx/Desktop/BRI_corpus_collection/results/alignments/procrustes_2017-2019.npy"
+  },
+  "2018-2020": {
+    "seed_pairs": 320,
+    "rot_matrix": "/Users/gxx/Desktop/BRI_corpus_collection/results/alignments/procrustes_2018-2020.npy"
+  },
+  "2020-2022": {
+    "seed_pairs": 146,
+    "rot_matrix": "/Users/gxx/Desktop/BRI_corpus_collection/results/alignments/procrustes_2020-2022.npy"
+  },
+  "2021-2023": {
+    "seed_pairs": 414,
+    "rot_matrix": "/Users/gxx/Desktop/BRI_corpus_collection/results/alignments/procrustes_2021-2023.npy"
+  },
+  "2022-2024": {
+    "seed_pairs": 409,
+    "rot_matrix": "/Users/gxx/Desktop/BRI_corpus_collection/results/alignments/procrustes_2022-2024.npy"
+  }
+}

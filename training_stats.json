@@ -1,0 +1,92 @@
+{
+  "cn": {
+    "total_articles": 141,
+    "windows": {
+      "2013-2015": {
+        "articles": 12,
+        "sentences": 12
+      },
+      "2014-2016": {
+        "articles": 15,
+        "sentences": 15
+      },
+      "2015-2017": {
+        "articles": 39,
+        "sentences": 39
+      },
+      "2016-2018": {
+        "articles": 47,
+        "sentences": 47
+      },
+      "2017-2019": {
+        "articles": 50,
+        "sentences": 50
+      },
+      "2018-2020": {
+        "articles": 27,
+        "sentences": 27
+      },
+      "2019-2021": {
+        "articles": 9,
+        "sentences": 9
+      },
+      "2020-2022": {
+        "articles": 20,
+        "sentences": 20
+      },
+      "2021-2023": {
+        "articles": 65,
+        "sentences": 65
+      },
+      "2022-2024": {
+        "articles": 71,
+        "sentences": 71
+      }
+    }
+  },
+  "en_west": {
+    "total_articles": 994,
+    "windows": {
+      "2013-2015": {
+        "articles": 82,
+        "sentences": 82
+      },
+      "2014-2016": {
+        "articles": 99,
+        "sentences": 99
+      },
+      "2015-2017": {
+        "articles": 100,
+        "sentences": 100
+      },
+      "2016-2018": {
+        "articles": 184,
+        "sentences": 184
+      },
+      "2017-2019": {
+        "articles": 283,
+        "sentences": 283
+      },
+      "2018-2020": {
+        "articles": 339,
+        "sentences": 339
+      },
+      "2019-2021": {
+        "articles": 316,
+        "sentences": 316
+      },
+      "2020-2022": {
+        "articles": 254,
+        "sentences": 254
+      },
+      "2021-2023": {
+        "articles": 252,
+        "sentences": 252
+      },
+      "2022-2024": {
+        "articles": 205,
+        "sentences": 205
+      }
+    }
+  }
+}
