@@ -1,0 +1,15 @@
+Robustness Test Report
+==================================================
+Alternative config: window=5, vector_size=200
+Original config:   window=10, vector_size=300
+
+  Cooperation-Conflict: Kendall's τ = 0.9556, p = 0.0000  (10 windows)
+    Trend directions: orig ↑, alt ↑ ✓
+  Development-Debt: Kendall's τ = 0.5394, p = 0.0311  (10 windows)
+    Trend directions: orig ↑, alt ↓ ✗
+  Openness-Closedness: Kendall's τ = 0.6293, p = 0.0119  (10 windows)
+    Trend directions: orig ↑, alt ↑ ✓
+  Win-Win_vs_Zero-Sum: Kendall's τ = -0.3146, p = 0.2087  (10 windows)
+    Trend directions: orig ↑, alt ↓ ✗
+  Multilateral-Unilateral: Kendall's τ = 0.7191, p = 0.0041  (10 windows)
+    Trend directions: orig ↑, alt ↑ ✓
